@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+/* ローディング画面 idは#記号を使う*/
+.MenuTitle{
+display: flex;
+margin-top: 20px;
+justify-content: center;
+  h2{
+    font-size: 40px;
+  }
+ }
+
+#menu{
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  max-width: 1020px;
+  margin: auto;
+  padding: 30px;
+
+  img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+  }
+
+  h2 {
+    padding: 5px 40px 0;
+    font-size: 30px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+}
